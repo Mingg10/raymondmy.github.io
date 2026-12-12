@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TRUSSES – Mechanical Project Detail</title>
+  <title>NASA LuSTR / TRUSSES – Project Detail</title>
   <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
 <body>
@@ -14,11 +14,12 @@
       <ul class="nav-links">
         <li><a href="../index.html#home">Home</a></li>
         <li><a href="../index.html#qualification">Qualification</a></li>
-        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#projects">Experience</a></li>
         <li><a href="../index.html#skills">Skills</a></li>
       </ul>
       <div class="nav-actions">
         <a class="btn ghost" href="../resume.pdf" target="_blank">Resume</a>
+        <a class="btn ghost" href="https://github.com/Mingg10" target="_blank" aria-label="GitHub">GitHub</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/mingguang-yang-308a0a23a" target="_blank" aria-label="LinkedIn">LinkedIn</a>
       </div>
     </nav>
@@ -28,20 +29,20 @@
     <!-- Sub-hero -->
     <section class="section subhero">
       <div class="container">
-        <a class="breadcrumb" href="../index.html#projects">← Back to Projects</a>
-        <h1>Lunar Rover & Docking System — Structural Design</h1>
-        <p class="muted"> Jan 2025 – Now · University of Pennsylvania </p>
+        <a class="breadcrumb" href="../index.html#projects">← Back to Experience</a>
+        <h1>NASA LASSIE: Multi-Robot Docking System (TRUSSES)</h1>
+        <p class="muted"> Jan 2025 - Now· University of Pennsylvania </p>
 
         <div class="pill-row">
-          <span class="pill">SolidWorks</span>
-          <span class="pill">ANSYS</span>
-          <span class="pill">GD&amp;T</span>
-          <span class="pill">Tolerance Stack-up</span>
-          <span class="pill">FEA / Modal</span>
-          <span class="pill">6061-T6 / PA12</span>
-          <span class="pill">CNC machining</span>
-          <span class="pill">3D printing</span>
-          <span class="pill">DFM / Assembly</span>
+          <span class="pill">ROS 2</span>
+          <span class="pill">April Tag</span>
+          <span class="pill">C++</span>
+          <span class="pill">Python</span>
+          <span class="pill">State Estimation</span>
+          <span class="pill">Controls</span>
+          <span class="pill">Raspberry Pi</span>
+          <span class="pill">Extended Kalman Filter</span>
+          <span class="pill">Mechanical Design</span>
         </div>
       </div>
     </section>
@@ -51,11 +52,11 @@
       <div class="container">
         <h2>Gallery</h2>
         <div class="gallery">
-          <img class="media" src="../assets/img/nasa/DM_CAD.png" alt="Docking mechanism CAD" />
-          <img class="media" src="../assets/img/nasa/SZT_CAD.png" alt="Spiral-Zipper turret CAD" />
-          <img class="media" src="../assets/img/nasa/rover.jpg" alt="Rover CAD" />
+          <img class="media" src="../assets/img/nasa/trusses.gif" alt="Field docking demo" />
+          <img class="media" src="../assets/img/nasa/SZT_CAD.png" alt="Docking view" />
+          <img class="media" src="../assets/img/nasa/rover.gif" alt="Rover Control setup" />
         </div>
-      </div>ß
+      </div>
     </section>
 
     <!-- Overview / Highlights -->
@@ -64,43 +65,23 @@
         <div class="card">
           <h2>Overview</h2>
           <ul class="bullets">
-            <li><b>Chassis design:</b> Lightweight box-frame in <b>6061-T6</b> with local ribs. Payload target <b>60 kg</b>.</li>
-            <li><b>Turret mechanism:</b> Spiral-Zipper yaw/pitch unit with <b>latched docking</b> and customized 3D printed torsion spring.</li>
-            <li><b>Interfaces:</b> Standardized mounting flanges; key fits held to <b>±0.2 mm</b> for turret–base alignment.</li>
-            <li><b>Materials &amp; process:</b> CNC-machined aluminum plates + printed <b>PA12 / ABS</b> fixtures.</li>
-            <li><b>Documentation:</b> Exploded views, BOM, and assembly notes for quick swap and maintenance.</li>
+            <li><b>Yaw–Pitch Turret & AprilTag Tracking:</b> Developed a two-axis turret for automated visual docking. The system continuously tracked AprilTags to align docking position and orientation within <b>±1.5° RMS error</b>.</li>
+            
+            <li><b>Rover Mechanical Design & Fabrication:</b> Modeled the 4-wheel rover chassis and docking interface in <b>SolidWorks</b>, fabricated using <b>3D printing and CNC-machined aluminum parts</b>, achieving a <b>60 kg load capacity</b> and high structural durability under field conditions.</li>
+            
+            <li><b>Rover Control System:</b> Implemented differential-drive motion control on <b>Raspberry Pi 4 with ROS2</b>, running real-time <b>PID velocity control</b> and motor feedback for smooth docking and cooperative push–pull operations.</li>
+            
+            <li><b>Localization & Sensor Fusion:</b> Integrated <b>GPS and IMU</b> data through an <b>Extended Kalman Filter (EKF)</b> in ROS2, achieving <b>&lt;0.3 m drift</b> over 50 m trajectories for robust outdoor navigation.</li>
           </ul>
         </div>
 
         <div class="card">
-          <h2>Validation</h2>
+          <h2>Highlights</h2>
           <ul class="bullets">
-            <li><b>FEA (linear):</b> Static checks under <b>3 g</b> ground impact. Max stress &lt; yield; SF ≥ <b>1.8</b>.</li>
-            <li><b>Modal:</b> First mode &gt; <b>35 Hz</b> to avoid operational vibration coupling.</li>
-            <li><b>Tolerance stack-up:</b> Docking latch repeatability within <b>±0.2 mm</b> at critical datums.</li>
-            <li><b>Field tests:</b> Multiple terrain trials; turret lock remains secure after repeated docking cycles.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container two-col">
-        <div class="card">
-          <h2>Manufacturing Notes</h2>
-          <ul class="bullets">
-            <li>Mixed process: water-jet blanks → CNC finish → deburr → anodize (select parts).</li>
-            <li>Printed PA12 /ABS jigs for wire-routing and sensor guards; quick to replace.</li>
-            <li>Fastener strategy: M6/M8 class 8.8; turret flange torque <b>15 N·m</b>.</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h2>My Role</h2>
-          <ul class="bullets">
-            <li>Led chassis layout, turret mechanism, and mounting interfaces.</li>
-            <li>Built exploded assemblies, BOM, and shop drawings with GD&amp;T.</li>
-            <li>Ran FEA/modal pre-checks and coordinated fabrication and fit-up.</li>
+            <li> Autonomous AprilTag tracking and yaw–pitch turret alignment (<b>±1.5° RMS</b>)</li>
+            <li> SolidWorks design, 3D printing, and CNC machining for a <b>60 kg load chassis</b></li>
+            <li> ROS2-based differential control with <b>PID velocity loop</b> on Raspberry Pi 4</li>
+            <li> GPS + IMU fusion via EKF, achieving less than<b> 0.3 m localization drift</b> over 50m navigation</li>
           </ul>
         </div>
       </div>
@@ -111,7 +92,7 @@
     <div class="container footer-grid">
       <div>
         <div class="brand-lg">Raymond Yang</div>
-        <div class="muted">Mechanical / Manufacturing Engineer</div>
+        <div class="muted">Systems Engineer</div>
       </div>
     </div>
   </footer>
